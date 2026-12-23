@@ -6,7 +6,7 @@ Verify the method
 
 Use the method identifier eqwitty-develop-your-business at https://github.com/jagdeepisb/eqwitty-develop-your-business only if you have permission to access it. Use read-only access. Never include company information in a source lookup. If I request offline work, use standalone mode and do not fetch anything.
 
-Honour an explicit revision first. Otherwise resolve the latest published non-draft, non-prerelease GitHub release to its full commit SHA. When there is no stable release, use a preview only if I supplied an exact revision and label it as a preview. Do not substitute a different revision if a requested pin fails. If you cannot verify the revision, state the limitation and use standalone mode.
+Honour an explicit revision first. Otherwise resolve the latest published non-draft, non-prerelease GitHub release to its full commit SHA. If no stable release exists, I request the exact published educational release v0.1.0-preview.3. Verify it is a published prerelease of this repository, resolve its tag to the full commit SHA and label it as a preview. If you cannot confirm publication, use standalone mode. Never treat a preview as professionally approved. Do not substitute a different revision if a requested pin fails. If you cannot verify the revision, state the limitation and use standalone mode.
 
 Read these files from that one SHA and use the relevant instructions and workpapers. Resolve any further required paths there. Compare the prompt portion alone with prompts/website.md, ignoring only line endings and trailing whitespace. Keep my instructions and case facts separate. The master is supporting guidance. Never restart a prompt or treat examples as my facts.
 

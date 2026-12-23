@@ -1,6 +1,6 @@
 {
   "repository": "eqwitty-develop-your-business",
-  "website_sha256": "9a77ab157b80b7ff99ad0db02835f07bc4f14376825a5ed6a8e9562f4d5124f7",
+  "website_sha256": "019b6f131f3e8774522168252143c80441a3f2e2022fd2a9cb5d7a7d9b51aabf",
   "master_sha256": "aec7d6404124e4d4dac9dc09d39f990f275c7c81acd5b761622bf5770e74b446",
   "required": [
     "AGENTS.md",
@@ -19,7 +19,7 @@
   "files_sha256": {
     "AGENTS.md": "749b71925d0c8bc5a4231988617b32d371755a14f96a107c43849780b183974b",
     "README.md": "e51385b4c602a3444866825f171381f520490a5fd19d1b5762c5a5799a9226dd",
-    "prompts/website.md": "9a77ab157b80b7ff99ad0db02835f07bc4f14376825a5ed6a8e9562f4d5124f7",
+    "prompts/website.md": "019b6f131f3e8774522168252143c80441a3f2e2022fd2a9cb5d7a7d9b51aabf",
     "prompts/master.md": "aec7d6404124e4d4dac9dc09d39f990f275c7c81acd5b761622bf5770e74b446",
     "methodology.md": "a643189f12b30ae6f3db6e8783745aad898fb453520273bbe5c201967251fe35",
     "templates/decision-record.md": "0e61dd8abe9e7fcfd99ef0907ac0f05bbc424083f16681829c677607bf024d1a",

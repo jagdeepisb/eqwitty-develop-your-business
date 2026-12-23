@@ -24,7 +24,7 @@ jobs:
           grep -qx 'OK' "$RUNNER_TEMP/results.log"
   preview:
     needs: verify
-    if: github.event_name == 'push' && github.repository == 'jagdeepisb/eqwitty-develop-your-business' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Publish eqwitty-develop-your-business v0.1.0-preview.2 after validation'
+    if: github.event_name == 'push' && github.repository == 'jagdeepisb/eqwitty-develop-your-business' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Publish eqwitty-develop-your-business v0.1.0-preview.3 after validation'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -37,4 +37,4 @@ jobs:
         run: |
           set -euo pipefail
           test "$(gh api "repos/$GH_REPO/commits/main" --jq .sha)" = "$GITHUB_SHA"
-          gh release create v0.1.0-preview.2 --target "$GITHUB_SHA" --prerelease --latest=false --title 'Develop Your Business · Educational preview' --notes "Download the source archive and open README.md. To use the preview with an assistant, supply this exact revision $GITHUB_SHA. This educational edition supports unissued working drafts only. Independent professional and cross-model qualification remain open. This edition clarifies attribution and mixed files in LICENSE.md. Teaching material and prompts use CC BY 4.0. Original code uses MIT. Eqwitty branding is reserved. Third-party terms are preserved."
+          gh release create v0.1.0-preview.3 --target "$GITHUB_SHA" --prerelease --latest=false --title 'Develop Your Business · Educational preview' --notes "Download the source archive and open README.md. The website prompt requests this published preview automatically when no stable edition exists. Verified revision $GITHUB_SHA. This educational edition supports unissued working drafts only. Independent professional and cross-model qualification remain open. Teaching material and prompts use CC BY 4.0. Original code uses MIT. Eqwitty branding is reserved. Third-party terms are preserved."

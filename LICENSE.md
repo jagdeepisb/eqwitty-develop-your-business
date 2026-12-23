@@ -21,6 +21,6 @@ When sharing content, credit the creators, retain supplied copyright, licence an
 
 Suggested credit for an unchanged copy
 
-> [Develop Your Business](https://github.com/jagdeepisb/eqwitty-develop-your-business) by Eqwitty contributors. Copyright © 2026 Eqwitty contributors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Version v0.1.0-preview.2.
+> [Develop Your Business](https://github.com/jagdeepisb/eqwitty-develop-your-business) by Eqwitty contributors. Copyright © 2026 Eqwitty contributors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Version v0.1.0-preview.3.
 
 For copies or substantial portions of the software, include the MIT copyright and permission notice. Retain applicable third-party notices with their materials.
