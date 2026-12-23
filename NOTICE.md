@@ -15,3 +15,5 @@ Space Grotesk © 2020 The Space Grotesk Project Authors and DM Sans © 2014 The 
 [Space Grotesk source](https://github.com/floriankarsten/space-grotesk/tree/03507d024a01282884232081fc6011c09ff4e849) · [DM Sans source](https://github.com/googlefonts/dm-fonts/tree/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26)
 
 The [source register](research/sources.md) describes the scope of external material. Publishers retain their rights in cited standards and other works. Third-party tools keep their own licences.
+
+See the [licensing guide](LICENSE.md) for mixed files, attribution and reserved brand rights.

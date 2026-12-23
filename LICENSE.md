@@ -1,16 +1,26 @@
-# Licences for Develop Your Business
+# Licensing for Develop Your Business
 
 Copyright © 2026 Eqwitty contributors.
 
-| Material | Licence |
+Each part of this edition has its own terms. Neither licence covers the entire repository.
+
+| Material | Terms |
 | --- | --- |
-| Original teaching text, prompts, fictional examples, worksheets, templates and explanatory diagrams | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
-| Original source code, scripts, styles, automated tests and executable examples | [MIT](LICENSES/MIT.txt) |
-| Eqwitty name, marks, logos, branded banners and visual identity | Reserved. The licences above grant no branding rights or endorsement. |
-| Fonts, third-party references and other third-party material | Their existing terms apply. See [attribution](NOTICE.md). |
+| Original methodology, educational text, prompts, instructional templates, worksheets, explanatory diagrams and fictional examples | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
+| Original code, scripts, automated tests, workflows, styles, structural schemas, machine-readable contracts and executable examples | [MIT](LICENSES/MIT.txt) |
+| Eqwitty name, marks, logos, branded artwork and visual identity | All rights reserved. No branding rights or endorsement are granted. |
+| Fonts, source records and other third-party materials | Their existing licences and notices apply. See [rights and attribution](NOTICE.md). |
 
-In a combined HTML reader, the text, code, brand and font components retain their respective terms. For an original workbook, the teaching content is CC BY 4.0 and the original formula code is MIT. Preserve the MIT notice when redistributing the code. No licence is granted over records supplied by users.
+## Mixed files
 
-## Suggested credit
+Apply the terms to each component. In a workbook, teaching text and original sample data use CC BY 4.0 and original formula code uses MIT. In a reader, report or template, the same distinction applies to content and implementation. Embedded marks and third-party material keep their separate terms. User records and confidential inputs are outside these grants.
 
-[Develop Your Business](https://github.com/jagdeepisb/eqwitty-develop-your-business) by Eqwitty contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you adapt the material, indicate what you changed and retain appropriate attribution.
+## Reuse and attribution
+
+When sharing content, credit the creators, retain supplied copyright, licence and disclaimer notices, link to the source where practicable and include the CC BY 4.0 licence or its link. Identify modifications and preserve prior change notices. Include the release or commit so readers can find the edition. Do not imply endorsement.
+
+Suggested credit for an unchanged copy
+
+> [Develop Your Business](https://github.com/jagdeepisb/eqwitty-develop-your-business) by Eqwitty contributors. Copyright © 2026 Eqwitty contributors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Version v0.1.0-preview.2.
+
+For copies or substantial portions of the software, include the MIT copyright and permission notice. Retain applicable third-party notices with their materials.
