@@ -1,0 +1,14 @@
+{
+  "resources": {
+    "title": "Develop Your Business",
+    "description": "Choose what to build, charge, test or stop. Compare reachable demand, paid behavior, contribution, capacity and cash, then record the evidence that would change your decision.",
+    "source": "methodology.md",
+    "anchor": "method"
+  },
+  "ai_prompts": {
+    "title": "Develop Your Business — founder decision prompt",
+    "description": "Copy the prompt, add your decision and constraints, and get a decision brief, a bounded test and an editable execution plan.",
+    "source": "prompts/master.md",
+    "anchor": "prompt"
+  }
+}

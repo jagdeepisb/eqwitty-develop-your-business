@@ -1,0 +1,6 @@
+{
+  "A_before_switch_minor": 86400,
+  "B_before_switch_minor": 74400,
+  "B_after_switch_minor": 56400,
+  "A_minus_B_after_switch_minor": 30000
+}

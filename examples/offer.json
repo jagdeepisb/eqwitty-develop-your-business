@@ -1,0 +1,29 @@
+{
+  "version": "offer-1",
+  "case_id": "D10",
+  "currency": "USD",
+  "minor_per_unit": 100,
+  "window": "Fictional enrollment week, observed through day 30; one B return open.",
+  "arms": {
+    "A": {
+      "assigned": 24,
+      "paid": 8,
+      "earned_minor": 48000,
+      "refunded_minor": 6000,
+      "delivery_minor": 14400,
+      "acquisition_minor": 4800,
+      "other_incremental_minor": 0,
+      "additional_refundable_minor": 0
+    },
+    "B": {
+      "assigned": 24,
+      "paid": 6,
+      "earned_minor": 54000,
+      "refunded_minor": 18000,
+      "delivery_minor": 16800,
+      "acquisition_minor": 4800,
+      "other_incremental_minor": 0,
+      "additional_refundable_minor": 9000
+    }
+  }
+}

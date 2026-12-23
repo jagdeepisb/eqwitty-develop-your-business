@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light dark;
+  --paper: #FFFFFF; --ink: #111111; --muted: #666666; --soft: #F5F5F5;
+  --line: #E5E5E5; --link: #174DA5; --tint: #EAF2FF; --accent: #3B82F6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #111111; --ink: #FFFFFF; --muted: #C5C5C5; --soft: #202020;
+          --line: #555555; --link: #9FC4FF; --tint: #192D4A; }
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 17px/1.58 'DM Sans', sans-serif; font-variant-numeric: tabular-nums; }
+main, article { max-width: 63rem; padding: 2rem clamp(1rem, 4vw, 3.5rem) 4rem; margin: auto; }
+h1, h2, h3, h4, button { font-family: 'Space Grotesk', sans-serif; font-weight: 700; line-height: 1.2; }
+h1 { font-size: clamp(2.15rem, 5vw, 3.5rem); margin: 1.75rem 0 1rem; }
+h2 { margin: 2.5rem 0 .8rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+h3, h4 { margin: 1.75rem 0 .5rem; }
+p, li, td, th, a, code { overflow-wrap: anywhere; }
+a { color: var(--link); text-underline-offset: .15em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+picture img { width: 100%; height: auto; }
+section, footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: .5rem; }
+nav { display: flex; gap: .6rem 1.25rem; flex-wrap: wrap; padding: 1rem 0; }
+table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.25rem 0; }
+td, th { padding: .65rem .8rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+pre { padding: 1rem; background: var(--soft); white-space: pre-wrap; }
+textarea { display: block; width: 100%; min-height: 12rem; resize: vertical; margin: 1rem 0;
+           background: var(--soft); color: var(--ink); border: 1px solid var(--line);
+           font: inherit; padding: 1rem; }
+button { padding: .65rem 1rem; background: var(--ink); color: var(--paper); border: 0; cursor: pointer; }
+details { margin: 1rem 0; } summary { cursor: pointer; } small { color: var(--muted); }
+@media print { :root { color-scheme: light; --paper: #fff; --ink: #111; --link: #174da5; }
+  nav, button, textarea, .prompt-controls { display: none; } table { overflow: visible; } }

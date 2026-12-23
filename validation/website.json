@@ -1,0 +1,33 @@
+{
+  "repository": "eqwitty-develop-your-business",
+  "website_sha256": "9a77ab157b80b7ff99ad0db02835f07bc4f14376825a5ed6a8e9562f4d5124f7",
+  "master_sha256": "aec7d6404124e4d4dac9dc09d39f990f275c7c81acd5b761622bf5770e74b446",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "handbook/decisions.md",
+    "handbook/decision-checks.md",
+    "templates/fieldwork.md",
+    "templates/commercial-handoff.md",
+    "templates/decision-review.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "749b71925d0c8bc5a4231988617b32d371755a14f96a107c43849780b183974b",
+    "README.md": "1b5b64341473a03506c0e2954df1484a01387ef834513983351627367132edb3",
+    "prompts/website.md": "9a77ab157b80b7ff99ad0db02835f07bc4f14376825a5ed6a8e9562f4d5124f7",
+    "prompts/master.md": "aec7d6404124e4d4dac9dc09d39f990f275c7c81acd5b761622bf5770e74b446",
+    "methodology.md": "a643189f12b30ae6f3db6e8783745aad898fb453520273bbe5c201967251fe35",
+    "templates/decision-record.md": "0e61dd8abe9e7fcfd99ef0907ac0f05bbc424083f16681829c677607bf024d1a",
+    "RELEASE.md": "fbc82952bbbf5f8798f36f9788c8c44cc7aeee0c4175b11d992a288fc5de4981",
+    "handbook/decisions.md": "ac969a7ca55131f6377f9d1b4c17d7841bb104648cfb380a05dd8c53c61dd65f",
+    "handbook/decision-checks.md": "db4b42b4ea7f0f8288fad5bd343e8400bd6d2b195cc2c7898f5cacfbd2141a2f",
+    "templates/fieldwork.md": "bfe62b7fd664096aeb27683e9c079febcb6831d96e473764b30557a761c85488",
+    "templates/commercial-handoff.md": "1b7da48b85f60fdedb1a59c17c64eb2a25469a6a8a9de3e298d85dcf14c2d43c",
+    "templates/decision-review.md": "b4bbf0ad99b4e1320ec3774b5f073fb7d3e148e2f85182ae30e3dc0b77aee6fe"
+  }
+}

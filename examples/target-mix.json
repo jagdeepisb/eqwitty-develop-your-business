@@ -1,0 +1,32 @@
+{
+  "version": "mix-1",
+  "currency": "USD",
+  "window": "Fictional mature 30 days per assigned account",
+  "switch_minor": 18000,
+  "groups": [
+    {
+      "group": "Single-site",
+      "target": 36,
+      "A": {
+        "assigned": 80,
+        "net_minor": 64000
+      },
+      "B": {
+        "assigned": 20,
+        "net_minor": 12000
+      }
+    },
+    {
+      "group": "Multi-site",
+      "target": 24,
+      "A": {
+        "assigned": 20,
+        "net_minor": 48000
+      },
+      "B": {
+        "assigned": 80,
+        "net_minor": 176000
+      }
+    }
+  ]
+}
