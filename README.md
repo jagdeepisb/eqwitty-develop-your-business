@@ -16,7 +16,7 @@ Decide what to build, charge, test or stop. Start with an idea, a customer conve
 
 **Resources.** Work through the [founder decision method](methodology.md). If a price or channel appears to win, check whether it still wins with the buyers you can reach next month. [Worked decision checks](handbook/decision-checks.md)
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 **Prompts.** Copy the [complete standalone prompt](prompts/master.md). Supply your decision, deadline, evidence and spending limit. The same method also works on paper.
 
@@ -26,7 +26,7 @@ Copy the [complete prompt](prompts/master.md) and add the decision, deadline and
 
 ```text
 Use https://github.com/jagdeepisb/eqwitty-develop-your-business.
-Pin its commit. State release status.
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt. State release status.
 Follow prompts/master.md there.
 My decision is [choice] by [date].
 My limits are [cash and hours].
@@ -61,3 +61,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Pilot capacity and spending permission
+
+An operator has twenty delivery hours and each trial takes four. Six trials exceed capacity. A job title gives no permission to spend. Even five trials need a documented spending limit.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.

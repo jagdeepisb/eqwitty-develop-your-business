@@ -52,3 +52,13 @@ Delete earnings, enter zero, restore a positive amount and reprice one constrain
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+List customer segment, sales market and spending location separately. A customer segment does not establish where money is spent. A job title does not establish authority. Name the proposed operator, documented approver, scope, amount limit and source of permission separately. Leave approval pending without evidence. Compare a no-spend baseline with a capped pilot and a larger option by incremental contribution, delivery hours, available capacity and cash floor. Record the owner, cost ceiling, deadline, review date, stop rule and result in editable cells. A failed budget, permission or capacity check must block launch.
+
+Segment | spend location and evidence | operator | approval source and limit | option | cost cap | capacity | deadline | stop rule | launch decision
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

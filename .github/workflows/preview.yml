@@ -1,9 +1,14 @@
-name: Verify and release the educational preview
+name: Verify methods and publish an approved stable edition
 on:
-  workflow_dispatch:
+  pull_request:
   push:
     branches: [main]
-    paths: [.github/workflows/preview.yml]
+  workflow_dispatch:
+    inputs:
+      release_sha:
+        description: Full approved main SHA for v0.1.0 (leave empty for verification only)
+        required: false
+        type: string
 permissions:
   contents: read
 jobs:
@@ -22,19 +27,45 @@ jobs:
           set -euo pipefail
           python -B -m unittest discover -s tests -v 2>&1 | tee "$RUNNER_TEMP/results.log"
           grep -qx 'OK' "$RUNNER_TEMP/results.log"
-  preview:
+  publish:
     needs: verify
-    if: github.event_name == 'push' && github.repository == 'jagdeepisb/eqwitty-develop-your-business' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Publish eqwitty-develop-your-business v0.1.0-preview.3 after validation'
+    if: >-
+      github.repository == 'jagdeepisb/eqwitty-develop-your-business' &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.release_sha == github.sha) ||
+       (github.event_name == 'push' && github.event.head_commit.message == 'Publish eqwitty-develop-your-business v0.1.0 after validation'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
+    concurrency: stable-publication
     permissions:
       contents: write
     steps:
-      - name: Publish the educational prerelease for the verified commit
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify release authority and publish once
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          TAG: v0.1.0
+          REVIEWED: ${{ inputs.release_sha }}
         run: |
           set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(gh api "repos/$GH_REPO/commits/main" --jq .sha)" = "$GITHUB_SHA"
-          gh release create v0.1.0-preview.3 --target "$GITHUB_SHA" --prerelease --latest=false --title 'Develop Your Business · Educational preview' --notes "Download the source archive and open README.md. The website prompt requests this published preview automatically when no stable edition exists. Verified revision $GITHUB_SHA. This educational edition supports unissued working drafts only. Independent professional and cross-model qualification remain open. Teaching material and prompts use CC BY 4.0. Original code uses MIT. Eqwitty branding is reserved. Third-party terms are preserved."
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            test "$(gh api "repos/$GH_REPO/commits/$GITHUB_SHA" --jq '.parents | length')" = 1
+            test "$(git log -1 --format=%B)" = "Publish eqwitty-develop-your-business $TAG after validation"
+          else
+            test "$REVIEWED" = "$GITHUB_SHA"
+          fi
+          git log -1 --format='%ae%n%ce' | grep -Ec '^[^@ ]+@users[.]noreply[.]github[.]com$' | grep -qx 2
+          mkdir "$RUNNER_TEMP/package"
+          cp prompts/{website,master}.md validation/website.json "$RUNNER_TEMP/package/"
+          cd "$RUNNER_TEMP/package"
+          sha256sum website.md master.md website.json > SHA256SUMS
+          gh api --method POST "repos/$GH_REPO/git/refs" -f ref="refs/tags/$TAG" -f sha="$GITHUB_SHA" --silent
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/$TAG" --jq .object.sha)" = "$GITHUB_SHA"
+          gh release create "$TAG" --verify-tag --latest --title "Develop Your Business · $TAG" --notes "Pilot capacity and spending permission. Download website.md for the guided workflow or extract the source archive and start with README.md. Verified commit $GITHUB_SHA. Use private working drafts only. No professional certification or cross-provider guarantee. Teaching material CC BY 4.0, original code MIT, branding reserved. Retain third-party notices." website.md master.md website.json SHA256SUMS
+          gh api "repos/$GH_REPO/releases/tags/$TAG" | jq -e --arg tag "$TAG" '.tag_name == $tag and .draft == false and .prerelease == false and (.assets | length) == 4'
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = "$TAG"
